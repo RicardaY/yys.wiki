@@ -52,20 +52,20 @@ auto_open_jc(long hd, CString jc_category, CString jc_index, CPoint start_xy, CP
 	#hd:窗口句柄 jc_category：加成类别：御魂、觉醒、探索。其中探索包含：金币加成（暂未实现代码，留了位置）、50%经验加成、		100经验加成 50/100经验混合加成  start_xy,end_xy：寻找的加成位置范围  
 auto_close_jc(long hd, CString jc_category, CString jc_index, CPoint start_xy, CPoint end_xy, dmsoft *dm, int gameclass, int index) #自动关加成  
 	#hd:窗口句柄 jc_category：加成类别：御魂、觉醒、探索。其中探索包含：金币加成（暂未实现代码，留了位置）、50%经验加成、		100经验加成 50/100经验混合加成 start_xy,end_xy：寻找的加成位置范围
-AutoRejectXS(long hd, dmsoft *dm, int gameclass, int index) #自动拒绝悬赏  
+AutoRejectXS(long hd, dmsoft *dm, int gameclass, int index)   #自动拒绝悬赏  
 
-returnYard(long hd,dmsoft *dm, int gameclass, int index) #返回庭院  
+returnYard(long hd,dmsoft *dm, int gameclass, int index)      #返回庭院  
 #各文件介绍(以下各个文件都继承yysfunction.cpp，里面的函数功能都是调用yysfunction.cpp的函数组合出具体的业务逻辑)
 BeginChangeYuHun.cpp：  	 #自动换御魂预设实现  
 BeginExplore.cpp：		 #探索功能实现  
 BeginJueXing.cpp：		 #觉醒功能实现  
 BeginRest.cpp：			 #定时休息功能实现  
-BeginRiLunZhiYun.cpp：	 #日轮之陨实现  
+BeginRiLunZhiYun.cpp：	         #日轮之陨实现  
 BeginTuPo.cpp：			 #个人突破实现  
-BeginYaoQiFengYin.cpp	  #妖气封印实现  
+BeginYaoQiFengYin.cpp	         #妖气封印实现  
 BeginYeYuanHuo.cpp：		 #业原火实现  
-BeginYongShengZhiHai.cpp：#永生之海实现  
-BeginYuhun.cpp：			 #御魂功能实现  
+BeginYongShengZhiHai.cpp：       #永生之海实现  
+BeginYuhun.cpp：                 #御魂功能实现  
 BeginYuLing.cpp：		 #御灵功能实现  
 CDragStatic.cpp：		 #拖动获取句柄  
 #以上这些文件中的函数最后分别在CGame1.cpp和CGame2.cpp的线程函数中被调用，实现脚本功能
